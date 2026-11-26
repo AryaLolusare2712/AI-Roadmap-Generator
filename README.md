@@ -1,5 +1,9 @@
 # 🤖 AI Roadmap Generator
 
+## Project contribution
+
+Turns a learner's goals into a structured AI-learning plan, making an otherwise open-ended path into practical next steps.
+
 ## Architecture
 
 ```mermaid
