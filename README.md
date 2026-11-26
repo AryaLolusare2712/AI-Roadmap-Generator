@@ -1,5 +1,15 @@
 # 🤖 AI Roadmap Generator
 
+## Architecture
+
+```mermaid
+flowchart LR
+  U[Learner goals] --> UI[Roadmap generator]
+  UI --> P[Prompt and planning logic]
+  P --> L[LLM]
+  L --> R[Structured AI learning roadmap]
+```
+
 The **AI Roadmap Generator** is an interactive Jupyter Notebook that helps users automatically create personalized AI learning roadmaps based on their goals, skill levels, and interests.  
 It leverages intelligent content generation and structured planning to outline the path to mastering Artificial Intelligence.
 
