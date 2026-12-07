@@ -1,7 +1,3 @@
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 # 🤖 AI Roadmap Generator
 
 ## Project contribution
@@ -74,3 +70,7 @@ It leverages intelligent content generation and structured planning to outline t
 3. Run the roadmap generation cells.
 
 4. Get your personalized AI learning roadmap instantly!
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
