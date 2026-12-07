@@ -1,3 +1,7 @@
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 # 🤖 AI Roadmap Generator
 
 ## Project contribution
